@@ -21,7 +21,6 @@
     ./hardware-configuration.nix
     ./modules/dev.nix
     ./modules/gaming.nix
-    # ./modules/gnome.nix
     ./modules/mango.nix
     ./modules/packages.nix
   ];

@@ -7,8 +7,6 @@
 
 {
 
-  nixpkgs.config.permittedInsecurePackages = [ "nexusmods-app-unfree-0.21.1" ];
-
   programs = {
     gamemode.enable = true;
     gamescope.enable = true;
@@ -24,7 +22,6 @@
     systemPackages = with pkgs; [
       lutris
       mangohud
-      nexusmods-app-unfree
     ];
   };
 

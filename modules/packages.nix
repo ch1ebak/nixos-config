@@ -13,9 +13,9 @@
       profiles.user.databases = [
         {
           settings."org/gnome/desktop/interface" = {
-            gtk-theme = "adw-gtk3-dark";
+            gtk-theme = "Nordic-darker";
             icon-theme = "Adwaita";
-            cursor-theme-name = "capitaine-cursors-white 24";
+            cursor-theme-name = "capitaine-cursors-white 15";
             font-name = "Atkinson Hyperlegible 10";
             document-font-name = "Atkinson Hyperlegible 10";
             monospace-font-name = "JetBrainsMono Nerd Font 10";
@@ -26,7 +26,6 @@
   };
 
   services = {
-    # displayManager.ly.enable = true;
     displayManager.gdm.enable = true;
     fstrim.enable = true;
     gnome.gnome-keyring.enable = true;
@@ -53,6 +52,7 @@
 
   environment = {
     systemPackages = with pkgs; [
+      pdftricks
       adwaita-icon-theme
       brightnessctl
       btop
@@ -86,7 +86,6 @@
       stow
       syncthing
       trash-cli
-      ungoogled-chromium
       wget
       wineWow64Packages.stable
       xdg-utils
