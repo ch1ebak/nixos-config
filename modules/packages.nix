@@ -52,8 +52,8 @@
 
   environment = {
     systemPackages = with pkgs; [
-      pdftricks
       adwaita-icon-theme
+      brave-origin
       brightnessctl
       btop
       calibre
@@ -79,19 +79,17 @@
       nwg-look
       polkit
       polkit_gnome
-      protontricks
       qbittorrent
       ripgrep
       rofi
       stow
+      superfile
       syncthing
       trash-cli
       wget
       wineWow64Packages.stable
       xdg-utils
       yazi
-      yt-dlp
-      zmk-studio
       zoxide
     ];
   };
