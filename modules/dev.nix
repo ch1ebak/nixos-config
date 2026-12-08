@@ -9,23 +9,23 @@
 
   environment = {
     systemPackages = with pkgs; [
-      astyle
-      bash-language-server
-      beautysh
-      ccls
+      emacs-gtk
       gcc
       gh
       libgcc
+      tree-sitter
+      # lsp
+      bash-language-server
       harper
-      jq
       jq-lsp
       lua-language-server
       nixd
+      # formatter
+      beautysh
+      jq
       nixfmt
       shellcheck
       stylua
-      tailwindcss-language-server
-      tree-sitter
     ];
   };
 

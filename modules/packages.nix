@@ -61,7 +61,6 @@
       ddcutil
       dopamine
       easyeffects
-      emacs-gtk
       fastfetch
       fd
       feh
@@ -83,13 +82,11 @@
       ripgrep
       rofi
       stow
-      superfile
       syncthing
       trash-cli
       wget
       wineWow64Packages.stable
       xdg-utils
-      yazi
       zoxide
     ];
   };
