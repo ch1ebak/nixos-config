@@ -21,7 +21,7 @@
   environment = {
     systemPackages = with pkgs; [
       amethyst-mod-manager-unfree
-      lutris
+      epic-games-launcher
       mangohud
       protontricks
       winetricks

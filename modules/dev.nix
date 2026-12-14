@@ -9,7 +9,7 @@
 
   environment = {
     systemPackages = with pkgs; [
-      emacs-gtk
+      emacs-pgtk
       gcc
       gh
       libgcc

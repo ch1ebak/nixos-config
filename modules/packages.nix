@@ -50,47 +50,6 @@
     };
   };
 
-  environment = {
-    systemPackages = with pkgs; [
-      adwaita-icon-theme
-      brave-origin
-      brightnessctl
-      btop
-      calibre
-      capitaine-cursors
-      ddcutil
-      dopamine
-      easyeffects
-      fastfetch
-      fd
-      feh
-      ferdium
-      file-roller
-      firefox
-      fzf
-      ghostty
-      git
-      github-desktop
-      imagemagick
-      killall
-      lsp-plugins
-      mpv
-      nwg-look
-      polkit
-      polkit_gnome
-      qbittorrent
-      ripgrep
-      rofi
-      stow
-      syncthing
-      trash-cli
-      wget
-      wineWow64Packages.stable
-      xdg-utils
-      zoxide
-    ];
-  };
-
   fonts = {
     packages = with pkgs; [
       atkinson-hyperlegible
@@ -128,6 +87,50 @@
       common.default = "gtk";
     };
     xdgOpenUsePortal = false;
+  };
+
+  environment = {
+    systemPackages = with pkgs; [
+      adwaita-icon-theme
+      brave-origin
+      brightnessctl
+      btop
+      calibre
+      capitaine-cursors
+      ddcutil
+      dopamine
+      easyeffects
+      fastfetch
+      fd
+      feh
+      ferdium
+      file-roller
+      firefox
+      fzf
+      ghostty
+      git
+      github-desktop
+      imagemagick
+      killall
+      lsp-plugins
+      mpv
+      neovim
+      nwg-look
+      polkit
+      polkit_gnome
+      qbittorrent
+      ripgrep
+      rofi
+      stow
+      syncthing
+      trash-cli
+      wget
+      wineWow64Packages.stable
+      xdg-utils
+      yazi
+      zoxide
+      surge-downloader
+    ];
   };
 
 }
