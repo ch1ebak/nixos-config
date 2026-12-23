@@ -116,6 +116,7 @@
       ferdium
       file-roller
       fzf
+      gh
       ghostty
       git
       github-desktop
@@ -141,7 +142,6 @@
       xdg-utils
       yazi
       zoxide
-      gh
     ];
   };
 
