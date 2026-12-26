@@ -1,29 +1,9 @@
 {
-  config,
-  lib,
   pkgs,
   ...
 }:
 
 {
-
-  programs = {
-    dconf = {
-      enable = true;
-      profiles.user.databases = [
-        {
-          settings."org/gnome/desktop/interface" = {
-            gtk-theme = "Nordic-darker";
-            icon-theme = "Adwaita";
-            cursor-theme-name = "capitaine-cursors-white 15";
-            font-name = "Atkinson Hyperlegible 10";
-            document-font-name = "Atkinson Hyperlegible 10";
-            monospace-font-name = "JetBrainsMono Nerd Font 10";
-          };
-        }
-      ];
-    };
-  };
 
   services = {
     displayManager = {
@@ -126,7 +106,6 @@
       lsd
       lsp-plugins
       mpv
-      ncdu
       neovim
       nwg-look
       polkit
@@ -140,7 +119,6 @@
       wget
       wineWow64Packages.stable
       xdg-utils
-      yazi
       zoxide
     ];
   };

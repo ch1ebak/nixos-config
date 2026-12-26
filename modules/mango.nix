@@ -1,6 +1,4 @@
 {
-  config,
-  lib,
   pkgs,
   ...
 }:
@@ -14,8 +12,8 @@
       cliphist
       egl-wayland
       grim
+      luciole
       noctalia
-      pcmanfm
     ];
   };
 

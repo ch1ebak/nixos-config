@@ -10,9 +10,6 @@
 # github.com/ch1ebak
 
 {
-  config,
-  lib,
-  pkgs,
   ...
 }:
 
